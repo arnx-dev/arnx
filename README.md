@@ -10,6 +10,7 @@ No failing test, no finding. Keep the tests you want, and they guard that behavi
 
 Open source (Apache 2.0). Python, JavaScript/TypeScript, Rust ([early](docs/WORKFLOW.md#rust-crates)) and Go
 ([early](docs/WORKFLOW.md#go-modules)).
+Guides, case studies and docs for coding agents: [arnx.dev](https://arnx.dev).
 
 ## Try it
 
