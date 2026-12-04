@@ -3,7 +3,18 @@
   "version": "0.1.17",
   "description": "Writes and runs tests for every change your coding agent makes, and asks what it cannot decide.",
   "license": "Apache-2.0",
-  "homepage": "https://github.com/arnx-dev/arnx#readme",
+  "homepage": "https://arnx.dev",
+  "keywords": [
+    "artificial-intelligence",
+    "claude-code",
+    "code-review",
+    "coding-agents",
+    "docker",
+    "llm",
+    "openai",
+    "regression-testing",
+    "testing"
+  ],
   "bugs": {
     "url": "https://github.com/arnx-dev/arnx/issues"
   },
